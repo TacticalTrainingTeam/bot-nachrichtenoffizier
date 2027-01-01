@@ -193,7 +193,7 @@ importers:
         version: 18.0.10
       node-cron:
         specifier: ^4.0.0
-        version: 4.6.0
+        version: 4.7.0
     devDependencies:
       '@eslint/js':
         specifier: ^10.0.1
@@ -561,8 +561,8 @@ packages:
   natural-compare@1.4.0:
     resolution: {integrity: sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==}
 
-  node-cron@4.6.0:
-    resolution: {integrity: sha512-Si/bzYiKRHOB8/a99T2+SDGN582ONDMSTlJr5oCkT6GtnqPjZ2s10eoQRYkW9ZHwjVxONL+W8Fb+qR0AHMQsdg==}
+  node-cron@4.7.0:
+    resolution: {integrity: sha512-5VidKgKMA0+88wqrMgR+wKddlLdiv8KyCyJf4oRjPpFvrPtXmqGHgRsKdE33FFyLpbB1U8Vl2kbii4I2aJs4Ew==}
     engines: {node: '>=20'}
 
   optionator@0.9.4:
@@ -1029,7 +1029,7 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  node-cron@4.6.0: {}
+  node-cron@4.7.0: {}
 
   optionator@0.9.4:
     dependencies:
